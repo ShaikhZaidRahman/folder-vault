@@ -41,7 +41,3 @@ A command-line vault that locks whole folders with AES-256-GCM under a key wrapp
 ## Passphrases and keys
 
 The practice passphrases are in data/passphrase.txt and data/new-passphrase.txt only so that the commands run without typing, and every practice file is made up. Without -p, Folder Vault asks for the passphrase and shows nothing as you type. A real passphrase never goes on the command line, in a file next to the vault, or on GitHub, and real vaults and key file backups stay off GitHub too.
-
-## What this project taught me
-
-WRITE TWO OR THREE SENTENCES IN YOUR OWN WORDS: WHAT WAS NEW, WHAT WAS HARD, WHAT YOU WOULD DO NEXT.
